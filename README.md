@@ -79,3 +79,15 @@ When the project is no longer needed, all AWS resources can be cleanly destroyed
 
 4.  **Confirmation:**
     -   After applying, you **must confirm the SNS subscription** by clicking the link sent to your email.
+
+
+
+---
+
+**Aryan Sharma**  
+B.Tech CSE (AI & DS) | Poornima University  
+GitHub: [@AryanSharma2206](https://github.com/AryanSharma2206)  
+LinkedIn: [linkedin.com/in/aryan-sharma2206](https://www.linkedin.com/in/aryan-sharma-a2a240353/)  
+Location: Jaipur, India
+---
+
