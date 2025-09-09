@@ -3,3 +3,5 @@
 *.tfstate.backup
 *.zip
 *.log
+.terraform/
+.terraform.lock.hcl
